@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Advisor",
+    "description": "Ports MiniMax Code's advisor to DSH: at key points the main model hands the full conversation to a separate reviewer model and continues with its advice. The advisor only reads — it never edits files or runs commands. Enable it per conversation in the composer model menu → Advisor and pick the advisor model and reasoning effort; consultations are on demand only, with no periodic reviews.",
+    "detail": "docs/DETAIL.md"
+  }
+}

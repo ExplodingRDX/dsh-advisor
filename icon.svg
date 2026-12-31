@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <mask id="advisor-check-cut">
+      <rect width="36" height="36" fill="white"/>
+      <path d="M11.5 20.6l3.8 3.8 7.2-7.6" stroke="black" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </mask>
+  </defs>
+  <rect x="13" y="4.5" width="18.5" height="13" rx="4" fill="#2563EB" fill-opacity="0.16"/>
+  <path d="M9 13H25A5 5 0 0 1 30 18V23A5 5 0 0 1 25 28H14L9 32.5V28H9A5 5 0 0 1 4 23V18A5 5 0 0 1 9 13Z" fill="#2563EB" mask="url(#advisor-check-cut)"/>
+</svg>
